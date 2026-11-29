@@ -1,0 +1,131 @@
+HOSTEL MANAGEMENT SYSTEM — SAMPLE OUTPUT
+
+Welcome to Hostel Management System!
+1 student record(s) loaded.
+
+===== HOSTEL MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Allocate Room
+5. Vacate Room
+6. Delete One Student
+0. Exit
+Enter your choice: 1
+
+Enter Student ID: -5
+Student ID must be a positive number!
+
+===== HOSTEL MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Allocate Room
+5. Vacate Room
+6. Delete One Student
+0. Exit
+Enter your choice: 1
+
+Enter Student ID: 101
+Enter Student Name: Ali
+Enter Department: Computer Systems Engineering
+Student added successfully!
+
+===== HOSTEL MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Allocate Room
+5. Vacate Room
+6. Delete One Student
+0. Exit
+Enter your choice: 2
+
+===== STUDENT RECORDS =====
+
+Student ID: 101
+Name: Ali
+Department: Computer Systems Engineering
+Room: Not Allocated
+
+===== HOSTEL MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Allocate Room
+5. Vacate Room
+6. Delete One Student
+0. Exit
+Enter your choice: 3
+
+Enter Student ID to search: 101
+
+Student Found!
+ID: 101
+Name: Ali
+Department: Computer Systems Engineering
+Room: Not Allocated
+
+===== HOSTEL MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Allocate Room
+5. Vacate Room
+6. Delete One Student
+0. Exit
+Enter your choice: 4
+
+Enter Student ID: 101
+Enter Room Number: 12
+Room allocated successfully!
+
+===== HOSTEL MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Allocate Room
+5. Vacate Room
+6. Delete One Student
+0. Exit
+Enter your choice: 5
+
+Enter Student ID: 101
+Room vacated successfully!
+
+===== HOSTEL MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Allocate Room
+5. Vacate Room
+6. Delete One Student
+0. Exit
+Enter your choice: 6
+
+Enter Student ID to delete: 101
+Student record deleted successfully!
+
+===== HOSTEL MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Allocate Room
+5. Vacate Room
+6. Delete One Student
+0. Exit
+Enter your choice: 2
+
+No student records found!
+
+===== HOSTEL MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Allocate Room
+5. Vacate Room
+6. Delete One Student
+0. Exit
+Enter your choice: 0
+
+Thank you for using Hostel Management System!

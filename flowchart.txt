@@ -1,0 +1,55 @@
+HOSTEL MANAGEMENT SYSTEM — FLOW DESCRIPTION
+
+START
+  |
+  v
+Initialize Student array and count
+  |
+  v
+Load student records from students.txt
+  |
+  v
+Display welcome message
+  |
+  v
+Display main menu
+  |
+  v
+Read menu choice
+  |
+  +--> 1: Add student (validate ID and details) --------+
+  +--> 2: Display all students -------------------------+
+  +--> 3: Search student by ID -------------------------+
+  +--> 4: Allocate room (check student and availability) +
+  +--> 5: Vacate room (check allocated room) ------------+
+  +--> 6: Delete student (search and remove record) -----+
+  +--> 0: Exit program
+  +--> Other: Display invalid-choice message
+                                                        |
+                                                        v
+                                            Is choice 0?
+                                             /       
+                                           No         Yes
+                                           |           |
+                                           +--> Menu  v
+                                                Save records
+                                                to students.txt
+                                                     |
+                                                     v
+                                                    END
+
+Key validation decisions:
+- Reject duplicate student IDs.
+- Reject zero or negative student IDs.
+- Reject empty student names and departments.
+- Check whether student exists before room allocation.
+- Reject invalid or non-positive room numbers.
+- Do not allocate an already occupied room.
+- Do not allocate another room to a student who already has one.
+- Do not vacate a room that is not allocated.
+- Do not delete a student who does not exist.
+- Check whether student exists before vacating a room.
+- Display a message if the student ID is not found during search.
+- Save updated student records in students.txt.
+- Automatically save updated records to students.txt after adding a student, allocating a room, vacating a room or deleting a student.
+- Save all records again when the user exits the program.
